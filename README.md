@@ -7,7 +7,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Focado em desenvolvimento backend, infraestrutura de TI e automação de testes utilizando UEFI Shell, PXE Boot, WinPE e Linux Live. Gosto de criar soluções eficientes, aprender e me divertir com novas tecnologias e transformar problemas em software.
+Focado em desenvolvimento web, infraestrutura de TI e automação de testes de servidores dedicados utilizando UEFI Shell, PXE Boot, WinPE e Linux Live. Gosto de criar soluções eficientes, aprender e me divertir com novas tecnologias e transformar problemas em software.
 
     📚️ Cursando o 7º período de Engenharia de Software 
     🎓 Conclusão prevista para Dezembro de 2027
